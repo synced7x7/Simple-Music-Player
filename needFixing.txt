@@ -1,0 +1,11 @@
+- update library doesnt work. should only add modified music
+- after updating anad refreshing should start with sort by date added
+- randomize hover characters should change to sequential 
+- new characters should be added and some bad looking char should be changed
+- adding a queue changes mainplaylist pointer
+- search UI fixed
+- search forgiveness fixed
+- mute unmute fix
+- multiple SMP open
+- not opened in icon in sidebar 
+- icon fix

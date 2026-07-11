@@ -12,7 +12,7 @@
 
 *Featuring real-time audio visualization, synced lyrics, and optimized memory management for libraries with 100,000+ tracks*
 
-[Features](#-key-features) • [Tech Stack](#-tech-stack) • [Installation](#-installation) • [Screenshots](#-screenshots) • [Architecture](#-technical-architecture)
+[Screenshots](#-screenshots) • [Features](#-key-features) • [Tech Stack](#-tech-stack) • [Installation](#-installation) •  [Architecture](#-technical-architecture)
 
 </div>
 
@@ -23,6 +23,24 @@
 **SyncedX Music Player** is a feature-rich, performance-optimized desktop music player developed from the ground up using **JavaFX** and **SQLite**. The project demonstrates advanced software engineering principles including database optimization, memory-efficient virtualization, real-time audio processing, and sophisticated UI/UX design.
 
 Built to handle massive music libraries without compromising performance, SyncedX employs virtualized rendering, lazy loading, and compressed caching to maintain smooth operation even with 100,000+ tracks.
+
+---
+
+---
+
+## 📸 Screenshots
+
+<div align="center">
+
+<img width="1920" height="1080" alt="Screenshot (403)" src="https://github.com/user-attachments/assets/fbe9c7d1-2f94-4255-ac1c-2abf4502cd8d" />
+<img width="1920" height="1080" alt="Screenshot (404)" src="https://github.com/user-attachments/assets/f924524e-6b79-4a1d-81ff-002d13dcc37a" />
+<img width="1920" height="1080" alt="Screenshot (405)" src="https://github.com/user-attachments/assets/540c782f-3e56-4fb0-a9db-6485502c3bf4" />
+<img width="1920" height="1080" alt="Screenshot (406)" src="https://github.com/user-attachments/assets/8549857d-4149-44f1-a251-59841e5560de" />
+<img width="1920" height="1080" alt="Screenshot (408)" src="https://github.com/user-attachments/assets/01d4ece6-24e9-4ce2-adac-5d6d2cc64065" />
+<img width="1920" height="1080" alt="Screenshot (410)" src="https://github.com/user-attachments/assets/5bf6c53c-f5e5-4c00-9eda-fe35a8996ff8" />
+<img width="1920" height="1080" alt="Screenshot (412)" src="https://github.com/user-attachments/assets/59e81b0d-c3bd-428a-9c01-d9167335755f" />
+
+</div>
 
 ---
 
@@ -159,23 +177,7 @@ Built to handle massive music libraries without compromising performance, Synced
    
    On first launch, choose your music folder to begin library scanning.
 
----
 
-## 📸 Screenshots
-
-<div align="center">
-
-<img width="1920" height="1080" alt="Screenshot (403)" src="https://github.com/user-attachments/assets/fbe9c7d1-2f94-4255-ac1c-2abf4502cd8d" />
-<img width="1920" height="1080" alt="Screenshot (404)" src="https://github.com/user-attachments/assets/f924524e-6b79-4a1d-81ff-002d13dcc37a" />
-<img width="1920" height="1080" alt="Screenshot (405)" src="https://github.com/user-attachments/assets/540c782f-3e56-4fb0-a9db-6485502c3bf4" />
-<img width="1920" height="1080" alt="Screenshot (406)" src="https://github.com/user-attachments/assets/8549857d-4149-44f1-a251-59841e5560de" />
-<img width="1920" height="1080" alt="Screenshot (408)" src="https://github.com/user-attachments/assets/01d4ece6-24e9-4ce2-adac-5d6d2cc64065" />
-<img width="1920" height="1080" alt="Screenshot (410)" src="https://github.com/user-attachments/assets/5bf6c53c-f5e5-4c00-9eda-fe35a8996ff8" />
-<img width="1920" height="1080" alt="Screenshot (412)" src="https://github.com/user-attachments/assets/59e81b0d-c3bd-428a-9c01-d9167335755f" />
-
-</div>
-
----
 
 ## 🚀 Development Journey
 
